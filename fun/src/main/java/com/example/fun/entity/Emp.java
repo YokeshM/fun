@@ -17,11 +17,20 @@ public class Emp {
     private String empNumber;
     //added department
     private String department;
+    //added role
+    private String role;
+    public String getRole(){
+        return role;
+    }
+    public void setRole(String role){
+        this.role=role;
+    }
     public String getDepartment(){
         return department;}
     public void setDepartment(String department){
         this.department=department;
     }
+
 
     public int getsNo() {
         return sNo;
