@@ -15,6 +15,13 @@ public class Emp {
     private int sNo;
     private String empName;
     private String empNumber;
+    //added department
+    private String department;
+    public String getDepartment(){
+        return department;}
+    public void setDepartment(String department){
+        this.department=department;
+    }
 
     public int getsNo() {
         return sNo;
@@ -39,7 +46,7 @@ public class Emp {
     public void setEmpNumber(String empNumber) {
         this.empNumber = empNumber;
     }
-
+// this is master branch
 
 
 

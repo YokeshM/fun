@@ -10,5 +10,4 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface EmpRepo extends JpaRepository<Emp,Integer> {
     public static final Logger log = LogManager.getLogger(EmpCon.class);
-    log.
 }

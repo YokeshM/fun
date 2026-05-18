@@ -23,7 +23,6 @@ public class EmpCon {
     public ResponseEntity<String> addEmp(@RequestBody Emp emp){
       empService.addEmp(emp);
       log.info("afnuafna");
-      log.
       return ResponseEntity.ok("Success");
     }
 }
